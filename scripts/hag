@@ -173,6 +173,10 @@ if [[ -n $repo ]] && command -v permint >/dev/null && repo_is_enrolled "$repo"; 
 			--read-file "$session_dir/expiry"
 			--read-file "$session_dir/refresher.pid"
 		)
+		# The profile's environment.allow_vars strips PERMINT_GRANT; injected
+		# credentials bypass that allow-list, and the exec env below is their
+		# source. Guarded by the mint, so an empty value never reaches nono.
+		nono_flags+=(--env-credential-map env://PERMINT_GRANT PERMINT_GRANT)
 	fi
 fi
 
