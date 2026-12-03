@@ -1,0 +1,6 @@
+#compdef th
+# Typer-style completion: the script must define a function and be tagged #compdef.
+_th() {
+	eval "$(env _TYPER_COMPLETE_ARGS="${words[1,$CURRENT]}" _TH_COMPLETE=complete_zsh th)"
+}
+_th "$@"

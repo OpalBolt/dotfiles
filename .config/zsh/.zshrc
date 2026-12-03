@@ -46,9 +46,6 @@ if (($+commands[mise])); then
 	eval "$(mise completion zsh)"
 fi
 
-if (($+commands[th])); then
-	eval "$(_TH_COMPLETE=source_zsh th)"
-fi
 
 # --- zplug ----------------------------------------------------------------
 # Clone zplug on first use, but never let a stalled download block startup.
