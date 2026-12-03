@@ -46,8 +46,8 @@ if (($+commands[mise])); then
 	eval "$(mise completion zsh)"
 fi
 
-if (($+commands[time - helper])); then
-	eval "$(_TIME_HELPER_COMPLETE=source_zsh time-helper)"
+if (($+commands[th])); then
+	eval "$(_TH_COMPLETE=source_zsh th)"
 fi
 
 # --- zplug ----------------------------------------------------------------
@@ -157,5 +157,4 @@ alias wifi-menu="$HOME/.config/fuzzel/scripts/wifi-menu.sh"
 alias sync_pacman_mirrors='reflector --country Denmark,Sweden,Norway,Germany --fastest 10 --protocol https --verbose'
 alias neofetch=fastfetch
 
-alias th=time-helper
 alias tw=timew
