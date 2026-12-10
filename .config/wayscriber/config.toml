@@ -1,6 +1,8 @@
 # Wayscriber screen annotation overlay. Launched from mango: Super+G frozen
-# background, Super+Shift+G blackboard, Super+Ctrl+G plain overlay.
-# Only two boards: the live overlay and a kanagawa blackboard.
+# background, Super+Shift+G blackboard, Super+Ctrl+G plain overlay,
+# Super+Alt+G scratch. Boards are kanagawa: the blackboard saves, the
+# scratch board never does and always starts blank. Ctrl+S in the overlay
+# exports a PNG with the drawings to ~/Pictures/Wayscriber.
 
 [boards]
 default_board = "transparent"
@@ -19,3 +21,14 @@ background = { rgb = [0.122, 0.122, 0.157] }
 # kanagawa wave: fujiWhite #DCD7BA
 default_pen_color = { rgb = [0.863, 0.843, 0.733] }
 auto_adjust_pen = true
+persist = true
+
+[[boards.items]]
+id = "scratch"
+name = "Scratch"
+# kanagawa wave: waveBlue2 #2D4F67 -- distinct from the blackboard at a glance
+background = { rgb = [0.176, 0.310, 0.404] }
+# kanagawa wave: carpYellow #E6C384
+default_pen_color = { rgb = [0.902, 0.765, 0.518] }
+auto_adjust_pen = true
+persist = false
