@@ -34,11 +34,6 @@ text_halo_enabled = false
 # is what text on the blackboard gets.
 [session]
 restore_tool_state = false
-# One session file per display instead of one per output. With per-output files
-# the daemon saves to session-wayland_0.json (no output in the name) while the
-# load used session-wayland_0-DP_3_...json, so every exit with drawings is
-# refused and parked in a .unsaved-<ms>.wayscriber-session file instead.
-per_output = false
 
 [boards]
 default_board = "transparent"
