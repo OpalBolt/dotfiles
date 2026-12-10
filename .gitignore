@@ -9,3 +9,11 @@ state.yml
 /.config/matugen/generated/foot-colors.ini
 /.config/zellij/themes/matugen.kdl
 .scratch
+
+# herdr runtime state (logs, sockets, sessions, plugins) lands in the repo
+# when ~/.config/herdr is stowed whole; only config.toml is ours
+.config/herdr/*
+!.config/herdr/config.toml
+
+# configurator saves leave timestamped backups next to the config
+.config/wayscriber/*.bak
