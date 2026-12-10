@@ -1,0 +1,21 @@
+# Wayscriber screen annotation overlay. Launched from mango: Super+G frozen
+# background, Super+Shift+G blackboard, Super+Ctrl+G plain overlay.
+# Only two boards: the live overlay and a kanagawa blackboard.
+
+[boards]
+default_board = "transparent"
+
+[[boards.items]]
+id = "transparent"
+name = "Overlay"
+background = "transparent"
+persist = true
+
+[[boards.items]]
+id = "blackboard"
+name = "Blackboard"
+# kanagawa wave: sumiInk1 #1F1F28
+background = { rgb = [0.122, 0.122, 0.157] }
+# kanagawa wave: fujiWhite #DCD7BA
+default_pen_color = { rgb = [0.863, 0.843, 0.733] }
+auto_adjust_pen = true

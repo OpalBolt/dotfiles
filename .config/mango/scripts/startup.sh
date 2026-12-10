@@ -13,6 +13,7 @@ dbus-update-activation-environment --systemd \
 # so WantedBy=graphical-session.target units only come up when something
 # actually reaches it (e.g. a login manager). Start the units we need directly.
 systemctl --user start voxtype.service
+systemctl --user start wayscriber.service
 
 # easyeffects ships a GNOME-only XDG autostart entry
 # (~/.config/autostart/com.github.wwmm.easyeffects.desktop), so
