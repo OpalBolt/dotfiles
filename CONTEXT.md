@@ -46,6 +46,26 @@ nono flags passed right of hag's `--` (`hag pi -- --allow /dir`); NONO*\* env va
 The pane's outermost process. Herdr reads its environ for the agent kind, so hag's own shell must hold this role for the whole session.
 _Avoid_: parent shell, wrapper process
 
+## Language — wayscriber
+
+**Frozen background**:
+The desktop snapshot behind the overlay, started with `--freeze` or toggled in-overlay. It is a launch mode, not a color.
+_Avoid_: backdrop, freeze color
+
+**Board**:
+One of wayscriber's canvases: the transparent Overlay over the live screen, or a solid background. `--mode <id>` picks the board a launch starts on.
+_Avoid_: mode, canvas
+
+**Blackboard**:
+The one solid board this repo keeps: kanagawa sumiInk1 background, fujiWhite pen.
+_Avoid_: dark mode, chalkboard
+
+## Language — herdr
+
+**Runtime state**:
+Everything herdr writes into `~/.config/herdr` besides `config.toml` — logs, sockets, `session.json`, `session-snapshots`, plugins. Ignored by git; visible in the repo only when the dir is stowed whole.
+_Avoid_: sessions, cache
+
 ## Language — Ollama tunnel
 
 **Inference host**:
