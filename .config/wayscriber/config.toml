@@ -4,6 +4,37 @@
 # scratch board never does and always starts blank. Ctrl+S in the overlay
 # exports a PNG with the drawings to ~/Pictures/Wayscriber.
 
+# Draw the toolbars inside the overlay's own layer surface instead of one GTK
+# layer surface each. Mango only gives an on-demand layer surface keyboard
+# focus when it is clicked, so separate bars cost a click before any shortcut
+# works.
+[ui.toolbar]
+backend = "builtin"
+
+# Copying and pasting the selection are the everyday actions, so they take the
+# plain chords; the full-screen capture keeps its clipboard copy on Ctrl+Alt+C.
+# Ctrl+V had no default binding, so nothing moves to Ctrl+Alt+V.
+[keybindings]
+copy_selection = ["Ctrl+C"]
+paste_selection = ["Ctrl+V"]
+capture_clipboard_full = ["Ctrl+Alt+C"]
+
+# Text is plain by default: no halo outline around the glyphs, and regular
+# weight. The halo stays off everywhere, so labels over busy backgrounds lose
+# the contrast it used to add.
+[drawing]
+default_thickness = 5.0
+default_font_size = 20.0
+font_weight = "normal"
+text_halo_enabled = false
+
+# Let the drawing defaults above win at startup. With this left on, the last
+# session restores its own tool, colour, thickness, and font size over them.
+# Text takes its colour from the pen, so the blackboard's fujiWhite pen colour
+# is what text on the blackboard gets.
+[session]
+restore_tool_state = false
+
 [boards]
 default_board = "transparent"
 

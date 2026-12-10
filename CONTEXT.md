@@ -57,8 +57,12 @@ One of wayscriber's canvases: the transparent Overlay over the live screen, or a
 _Avoid_: mode, canvas
 
 **Blackboard**:
-The one solid board this repo keeps: kanagawa sumiInk1 background, fujiWhite pen.
+The solid board that saves: kanagawa sumiInk1 background, fujiWhite pen.
 _Avoid_: dark mode, chalkboard
+
+**Scratch board**:
+The solid board that never saves, so every launch starts it blank: kanagawa waveBlue2 background, carpYellow pen.
+_Avoid_: blank session, scratchpad
 
 ## Language — herdr
 
